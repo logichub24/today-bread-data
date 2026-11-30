@@ -1,64 +1,64 @@
 {
   "stores": {
     "name": "매장(LOCALDATA)",
-    "lastAttemptAt": "2026-11-29",
-    "lastSuccessAt": "2026-11-29",
+    "lastAttemptAt": "2026-11-30",
+    "lastSuccessAt": "2026-11-30",
     "failStreak": 0,
     "lastError": null,
     "lastCount": 20302
   },
   "HP-": {
     "name": "몽블랑제(홈플러스 전단)",
-    "lastAttemptAt": "2026-11-29",
+    "lastAttemptAt": "2026-11-30",
     "lastSuccessAt": "2026-11-25",
-    "failStreak": 4,
+    "failStreak": 5,
     "lastError": "전단 번호나 기간이 비어 있습니다.",
     "lastCount": 0
   },
   "PB-": {
     "name": "파리바게뜨 공식",
-    "lastAttemptAt": "2026-11-29",
-    "lastSuccessAt": "2026-11-29",
+    "lastAttemptAt": "2026-11-30",
+    "lastSuccessAt": "2026-11-30",
     "failStreak": 0,
     "lastError": null,
-    "lastCount": 16
+    "lastCount": 15
   },
   "TL-": {
     "name": "뚜레쥬르 공식",
-    "lastAttemptAt": "2026-11-29",
-    "lastSuccessAt": "2026-11-29",
+    "lastAttemptAt": "2026-11-30",
+    "lastSuccessAt": "2026-11-30",
     "failStreak": 0,
     "lastError": null,
     "lastCount": 4
   },
   "DK-": {
     "name": "던킨 공식",
-    "lastAttemptAt": "2026-11-29",
-    "lastSuccessAt": "2026-11-29",
+    "lastAttemptAt": "2026-11-30",
+    "lastSuccessAt": "2026-11-30",
     "failStreak": 0,
     "lastError": null,
     "lastCount": 15
   },
   "BN-": {
     "name": "브레댄코 공식",
-    "lastAttemptAt": "2026-11-29",
+    "lastAttemptAt": "2026-11-30",
     "lastSuccessAt": "2026-11-21",
-    "failStreak": 10,
+    "failStreak": 11,
     "lastError": "Unexpected token '<', \"<html><bod\"... is not valid JSON",
     "lastCount": 0
   },
   "PC-": {
     "name": "파리크라상 공식",
-    "lastAttemptAt": "2026-11-29",
+    "lastAttemptAt": "2026-11-30",
     "lastSuccessAt": "2026-11-21",
-    "failStreak": 10,
+    "failStreak": 11,
     "lastError": "오류 없이 0건",
     "lastCount": 1
   },
   "DC-": {
     "name": "떡보의하루 공식",
-    "lastAttemptAt": "2026-11-29",
-    "lastSuccessAt": "2026-11-29",
+    "lastAttemptAt": "2026-11-30",
+    "lastSuccessAt": "2026-11-30",
     "failStreak": 0,
     "lastError": null,
     "lastCount": 1
