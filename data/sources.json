@@ -1,64 +1,64 @@
 {
   "stores": {
     "name": "매장(LOCALDATA)",
-    "lastAttemptAt": "2026-12-03",
-    "lastSuccessAt": "2026-12-03",
+    "lastAttemptAt": "2026-12-04",
+    "lastSuccessAt": "2026-12-04",
     "failStreak": 0,
     "lastError": null,
-    "lastCount": 20299
+    "lastCount": 20301
   },
   "HP-": {
     "name": "몽블랑제(홈플러스 전단)",
-    "lastAttemptAt": "2026-12-03",
+    "lastAttemptAt": "2026-12-04",
     "lastSuccessAt": "2026-11-25",
-    "failStreak": 7,
+    "failStreak": 8,
     "lastError": "전단 번호나 기간이 비어 있습니다.",
     "lastCount": 0
   },
   "PB-": {
     "name": "파리바게뜨 공식",
-    "lastAttemptAt": "2026-12-03",
-    "lastSuccessAt": "2026-12-03",
+    "lastAttemptAt": "2026-12-04",
+    "lastSuccessAt": "2026-12-04",
     "failStreak": 0,
     "lastError": null,
     "lastCount": 14
   },
   "TL-": {
     "name": "뚜레쥬르 공식",
-    "lastAttemptAt": "2026-12-03",
-    "lastSuccessAt": "2026-12-03",
+    "lastAttemptAt": "2026-12-04",
+    "lastSuccessAt": "2026-12-04",
     "failStreak": 0,
     "lastError": null,
     "lastCount": 3
   },
   "DK-": {
     "name": "던킨 공식",
-    "lastAttemptAt": "2026-12-03",
-    "lastSuccessAt": "2026-12-03",
+    "lastAttemptAt": "2026-12-04",
+    "lastSuccessAt": "2026-12-04",
     "failStreak": 0,
     "lastError": null,
-    "lastCount": 14
+    "lastCount": 13
   },
   "BN-": {
     "name": "브레댄코 공식",
-    "lastAttemptAt": "2026-12-03",
+    "lastAttemptAt": "2026-12-04",
     "lastSuccessAt": "2026-11-21",
-    "failStreak": 13,
+    "failStreak": 14,
     "lastError": "Unexpected token '<', \"<html><bod\"... is not valid JSON",
     "lastCount": 0
   },
   "PC-": {
     "name": "파리크라상 공식",
-    "lastAttemptAt": "2026-12-03",
+    "lastAttemptAt": "2026-12-04",
     "lastSuccessAt": "2026-11-21",
-    "failStreak": 13,
+    "failStreak": 14,
     "lastError": "오류 없이 0건",
     "lastCount": 1
   },
   "DC-": {
     "name": "떡보의하루 공식",
-    "lastAttemptAt": "2026-12-03",
-    "lastSuccessAt": "2026-12-03",
+    "lastAttemptAt": "2026-12-04",
+    "lastSuccessAt": "2026-12-04",
     "failStreak": 0,
     "lastError": null,
     "lastCount": 1
