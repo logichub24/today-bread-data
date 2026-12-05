@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04",
-  "total": 20301,
+  "generatedAt": "2026-12-05",
+  "total": 20309,
   "regions": [
     {
       "slug": "gyeonggi",
       "name": "경기도",
-      "count": 4585,
+      "count": 4584,
       "minLat": 36.958343,
       "maxLat": 38.181273,
       "minLng": 126.543235,
@@ -14,7 +14,7 @@
     {
       "slug": "seoul",
       "name": "서울특별시",
-      "count": 4308,
+      "count": 4316,
       "minLat": 37.434302,
       "maxLat": 37.687082,
       "minLng": 126.802052,
@@ -23,7 +23,7 @@
     {
       "slug": "gyeongnam",
       "name": "경상남도",
-      "count": 1283,
+      "count": 1284,
       "minLat": 34.728648,
       "maxLat": 35.749689,
       "minLng": 127.623398,
@@ -32,7 +32,7 @@
     {
       "slug": "jeonnam-gwangju",
       "name": "전남광주통합특별시",
-      "count": 1222,
+      "count": 1224,
       "minLat": 34.17674,
       "maxLat": 35.429656,
       "minLng": 125.93003,
@@ -41,7 +41,7 @@
     {
       "slug": "busan",
       "name": "부산광역시",
-      "count": 1198,
+      "count": 1197,
       "minLat": 35.04508969956558,
       "maxLat": 35.365355,
       "minLng": 128.8071984934235,
@@ -50,7 +50,7 @@
     {
       "slug": "gyeongbuk",
       "name": "경상북도",
-      "count": 1089,
+      "count": 1087,
       "minLat": 35.593802,
       "maxLat": 37.500737,
       "minLng": 127.94844,
@@ -59,7 +59,7 @@
     {
       "slug": "daegu",
       "name": "대구광역시",
-      "count": 995,
+      "count": 994,
       "minLat": 35.644466,
       "maxLat": 36.240854,
       "minLng": 128.409022,
@@ -68,7 +68,7 @@
     {
       "slug": "incheon",
       "name": "인천광역시",
-      "count": 970,
+      "count": 973,
       "minLat": 37.260085,
       "maxLat": 37.968649,
       "minLng": 124.668362,
@@ -90,7 +90,7 @@
       "minLat": 37.101819,
       "maxLat": 38.447318,
       "minLng": 127.216134,
-      "maxLng": 129.336252
+      "maxLng": 129.233245
     },
     {
       "slug": "daejeon",
@@ -131,7 +131,7 @@
     {
       "slug": "ulsan",
       "name": "울산광역시",
-      "count": 377,
+      "count": 376,
       "minLat": 35.348805,
       "maxLat": 35.653085,
       "minLng": 129.09103,
