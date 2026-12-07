@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06",
-  "total": 20271,
+  "generatedAt": "2026-12-07",
+  "total": 20270,
   "regions": [
     {
       "slug": "gyeonggi",
@@ -32,7 +32,7 @@
     {
       "slug": "jeonnam-gwangju",
       "name": "전남광주통합특별시",
-      "count": 1222,
+      "count": 1221,
       "minLat": 34.17674,
       "maxLat": 35.429656,
       "minLng": 125.93003,
