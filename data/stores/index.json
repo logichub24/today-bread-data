@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07",
-  "total": 20270,
+  "generatedAt": "2026-12-08",
+  "total": 20271,
   "regions": [
     {
       "slug": "gyeonggi",
@@ -113,7 +113,7 @@
     {
       "slug": "jeju",
       "name": "제주특별자치도",
-      "count": 629,
+      "count": 630,
       "minLat": 33.209882,
       "maxLat": 33.563511,
       "minLng": 126.168618,
