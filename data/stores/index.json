@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10",
-  "total": 20264,
+  "generatedAt": "2026-12-11",
+  "total": 20261,
   "regions": [
     {
       "slug": "gyeonggi",
       "name": "경기도",
-      "count": 4574,
+      "count": 4575,
       "minLat": 36.958343,
       "maxLat": 38.181273,
       "minLng": 126.543235,
@@ -14,7 +14,7 @@
     {
       "slug": "seoul",
       "name": "서울특별시",
-      "count": 4304,
+      "count": 4305,
       "minLat": 37.434302,
       "maxLat": 37.687082,
       "minLng": 126.802052,
@@ -23,7 +23,7 @@
     {
       "slug": "gyeongnam",
       "name": "경상남도",
-      "count": 1283,
+      "count": 1282,
       "minLat": 34.728648,
       "maxLat": 35.749689,
       "minLng": 127.623398,
@@ -41,7 +41,7 @@
     {
       "slug": "busan",
       "name": "부산광역시",
-      "count": 1196,
+      "count": 1195,
       "minLat": 35.04508969956558,
       "maxLat": 35.365355,
       "minLng": 128.8071984934235,
@@ -50,7 +50,7 @@
     {
       "slug": "gyeongbuk",
       "name": "경상북도",
-      "count": 1087,
+      "count": 1086,
       "minLat": 35.593802,
       "maxLat": 37.500737,
       "minLng": 127.94844,
@@ -68,7 +68,7 @@
     {
       "slug": "incheon",
       "name": "인천광역시",
-      "count": 971,
+      "count": 970,
       "minLat": 37.260085,
       "maxLat": 37.968649,
       "minLng": 124.668362,
@@ -104,7 +104,7 @@
     {
       "slug": "jeonbuk",
       "name": "전북특별자치도",
-      "count": 635,
+      "count": 636,
       "minLat": 35.339188,
       "maxLat": 36.118089,
       "minLng": 125.981944,
@@ -131,7 +131,7 @@
     {
       "slug": "ulsan",
       "name": "울산광역시",
-      "count": 375,
+      "count": 374,
       "minLat": 35.348805,
       "maxLat": 35.653085,
       "minLng": 129.09103,
@@ -140,7 +140,7 @@
     {
       "slug": "sejong",
       "name": "세종특별자치시",
-      "count": 149,
+      "count": 148,
       "minLat": 36.439733,
       "maxLat": 36.732319,
       "minLng": 127.151042,
