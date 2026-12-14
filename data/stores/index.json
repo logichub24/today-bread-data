@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13",
-  "total": 20267,
+  "generatedAt": "2026-12-14",
+  "total": 20265,
   "regions": [
     {
       "slug": "gyeonggi",
@@ -14,7 +14,7 @@
     {
       "slug": "seoul",
       "name": "서울특별시",
-      "count": 4313,
+      "count": 4311,
       "minLat": 37.434302,
       "maxLat": 37.687082,
       "minLng": 126.802052,
