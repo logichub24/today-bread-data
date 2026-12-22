@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21",
-  "total": 20274,
+  "generatedAt": "2026-12-22",
+  "total": 20269,
   "regions": [
     {
       "slug": "gyeonggi",
       "name": "경기도",
-      "count": 4560,
+      "count": 4558,
       "minLat": 36.958343,
       "maxLat": 38.181273,
       "minLng": 126.543235,
@@ -14,7 +14,7 @@
     {
       "slug": "seoul",
       "name": "서울특별시",
-      "count": 4320,
+      "count": 4319,
       "minLat": 37.434302,
       "maxLat": 37.687082,
       "minLng": 126.802052,
@@ -32,7 +32,7 @@
     {
       "slug": "jeonnam-gwangju",
       "name": "전남광주통합특별시",
-      "count": 1225,
+      "count": 1224,
       "minLat": 34.17674,
       "maxLat": 35.429656,
       "minLng": 125.93003,
@@ -104,7 +104,7 @@
     {
       "slug": "jeonbuk",
       "name": "전북특별자치도",
-      "count": 640,
+      "count": 639,
       "minLat": 35.339188,
       "maxLat": 36.118089,
       "minLng": 125.981944,
