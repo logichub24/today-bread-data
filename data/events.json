@@ -120,6 +120,36 @@
     "editorPick": false
   },
   {
+    "id": "PB-winter-pb-happypoint-event",
+    "brandId": "B001",
+    "title": "☃️겨울을 팝하게, 모바일교환권 사용 시 ♥️해피포인트 최대 2만P 적립",
+    "summary": "☃️겨울을 팝하게, 모바일교환권 사용 시 ♥️해피포인트 최대 2만P 적립",
+    "description": "파리바게뜨 공식 프로모션 페이지에 게시된 행사입니다. 자세한 내용은 출처 링크에서 확인하세요.",
+    "type": "MEMBERSHIP",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-31",
+    "createdAt": "2026-12-24",
+    "originalPrice": null,
+    "salePrice": null,
+    "conditions": "자세한 조건은 파리바게뜨 공식 프로모션 페이지에서 확인해 주세요.",
+    "couponRequired": false,
+    "membershipRequired": true,
+    "paymentCondition": null,
+    "onlineOnly": false,
+    "offlineOnly": false,
+    "applicableStores": "ALL_STORES",
+    "relatedBreadIds": [],
+    "tags": [
+      "파리바게뜨",
+      "공식"
+    ],
+    "sourceName": "파리바게뜨 공식 프로모션",
+    "sourceUrl": "https://www.paris.co.kr/promotion/winter-pb-happypoint-event/",
+    "verifiedAt": "2026-12-24",
+    "verificationStatus": "VERIFIED",
+    "editorPick": false
+  },
+  {
     "id": "PB-pb-winter-goods-with-kakao",
     "brandId": "B001",
     "title": "🥰춘식이 행복 키링 세트 9,900원♥️",
@@ -145,7 +175,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/pb-winter-goods-with-kakao/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -175,7 +205,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/2026-holiday-cake/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -205,37 +235,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/2026winter_milk_cake/",
-    "verifiedAt": "2026-12-23",
-    "verificationStatus": "VERIFIED",
-    "editorPick": false
-  },
-  {
-    "id": "PB-diycake2026",
-    "brandId": "B001",
-    "title": "🎂생크림샤르르(DIY 케꾸)사전예약 시 마크리 랜덤 포토카드(2매입)&DIY 케꾸 키트 100원",
-    "summary": "🎂생크림샤르르(DIY 케꾸)사전예약 시 마크리 랜덤 포토카드(2매입)&DIY 케꾸 키트 100원",
-    "description": "파리바게뜨 공식 프로모션 페이지에 게시된 행사입니다. 자세한 내용은 출처 링크에서 확인하세요.",
-    "type": "CARD",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-23",
-    "createdAt": "2026-12-08",
-    "originalPrice": null,
-    "salePrice": null,
-    "conditions": "자세한 조건은 파리바게뜨 공식 프로모션 페이지에서 확인해 주세요.",
-    "couponRequired": false,
-    "membershipRequired": false,
-    "paymentCondition": null,
-    "onlineOnly": false,
-    "offlineOnly": false,
-    "applicableStores": "ALL_STORES",
-    "relatedBreadIds": [],
-    "tags": [
-      "파리바게뜨",
-      "공식"
-    ],
-    "sourceName": "파리바게뜨 공식 프로모션",
-    "sourceUrl": "https://www.paris.co.kr/promotion/diycake2026/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -265,7 +265,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/pb-benefit-dec-2026/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -295,7 +295,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/kt-membership-dec-2026/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -325,7 +325,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/paran-label-new-product/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -355,7 +355,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/pb_new_product_cheese/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -385,7 +385,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/lets-pb-go-product/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -415,7 +415,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/catering-box-service/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -447,7 +447,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/pb-blue-label-product/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -477,7 +477,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/cafe-de-dessert/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -507,7 +507,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/pb-blue-label-matcha/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -537,7 +537,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/bite-bread/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -567,7 +567,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/pb-with-lafc/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -597,7 +597,7 @@
     ],
     "sourceName": "파리바게뜨 공식 프로모션",
     "sourceUrl": "https://www.paris.co.kr/promotion/pbxkdh-golden/",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -627,7 +627,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=A",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -657,7 +657,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=A",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -687,7 +687,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=A",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -717,7 +717,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=A",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -747,7 +747,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=A",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -777,7 +777,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=A",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -807,7 +807,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=A",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -839,7 +839,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=A",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -869,7 +869,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=A",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -899,7 +899,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=B",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -929,7 +929,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=B",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -959,7 +959,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=B",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -989,7 +989,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=B",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -1019,7 +1019,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=B",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -1049,7 +1049,7 @@
     ],
     "sourceName": "던킨 공식 이벤트",
     "sourceUrl": "https://www.dunkindonuts.co.kr/event?flag=B",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   },
@@ -1079,7 +1079,7 @@
     ],
     "sourceName": "떡보의하루 공식 이벤트",
     "sourceUrl": "https://www.dcake.co.kr/mania_event.asp",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
     "verificationStatus": "VERIFIED",
     "editorPick": false
   }
