@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22",
-  "total": 20269,
+  "generatedAt": "2026-12-23",
+  "total": 20266,
   "regions": [
     {
       "slug": "gyeonggi",
       "name": "경기도",
-      "count": 4558,
+      "count": 4559,
       "minLat": 36.958343,
       "maxLat": 38.181273,
       "minLng": 126.543235,
@@ -32,7 +32,7 @@
     {
       "slug": "jeonnam-gwangju",
       "name": "전남광주통합특별시",
-      "count": 1224,
+      "count": 1225,
       "minLat": 34.17674,
       "maxLat": 35.429656,
       "minLng": 125.93003,
@@ -41,7 +41,7 @@
     {
       "slug": "busan",
       "name": "부산광역시",
-      "count": 1201,
+      "count": 1199,
       "minLat": 35.04508969956558,
       "maxLat": 35.365355,
       "minLng": 128.8071984934235,
@@ -59,7 +59,7 @@
     {
       "slug": "daegu",
       "name": "대구광역시",
-      "count": 996,
+      "count": 995,
       "minLat": 35.644466,
       "maxLat": 36.240854,
       "minLng": 128.409022,
@@ -68,7 +68,7 @@
     {
       "slug": "incheon",
       "name": "인천광역시",
-      "count": 970,
+      "count": 967,
       "minLat": 37.260085,
       "maxLat": 37.968649,
       "minLng": 124.668362,
@@ -77,7 +77,7 @@
     {
       "slug": "chungnam",
       "name": "충청남도",
-      "count": 881,
+      "count": 882,
       "minLat": 36.011149,
       "maxLat": 37.00981,
       "minLng": 126.230343,
@@ -86,7 +86,7 @@
     {
       "slug": "gangwon",
       "name": "강원특별자치도",
-      "count": 709,
+      "count": 710,
       "minLat": 37.101819,
       "maxLat": 38.447318,
       "minLng": 127.216134,
@@ -95,7 +95,7 @@
     {
       "slug": "daejeon",
       "name": "대전광역시",
-      "count": 648,
+      "count": 647,
       "minLat": 36.223972,
       "maxLat": 36.452599,
       "minLng": 127.289808,
@@ -113,7 +113,7 @@
     {
       "slug": "jeju",
       "name": "제주특별자치도",
-      "count": 628,
+      "count": 627,
       "minLat": 33.209882,
       "maxLat": 33.563511,
       "minLng": 126.168618,
@@ -131,11 +131,11 @@
     {
       "slug": "ulsan",
       "name": "울산광역시",
-      "count": 373,
+      "count": 374,
       "minLat": 35.348805,
       "maxLat": 35.653085,
       "minLng": 129.09103,
-      "maxLng": 129.455495
+      "maxLng": 129.457385
     },
     {
       "slug": "sejong",
