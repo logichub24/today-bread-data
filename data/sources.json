@@ -1,64 +1,64 @@
 {
   "stores": {
     "name": "매장(LOCALDATA)",
-    "lastAttemptAt": "2026-12-29",
-    "lastSuccessAt": "2026-12-29",
+    "lastAttemptAt": "2026-12-30",
+    "lastSuccessAt": "2026-12-30",
     "failStreak": 0,
     "lastError": null,
-    "lastCount": 20223
+    "lastCount": 20194
   },
   "HP-": {
     "name": "몽블랑제(홈플러스 전단)",
-    "lastAttemptAt": "2026-12-29",
+    "lastAttemptAt": "2026-12-30",
     "lastSuccessAt": "2026-12-24",
-    "failStreak": 5,
+    "failStreak": 6,
     "lastError": "전단 페이지 응답 502",
     "lastCount": 0
   },
   "PB-": {
     "name": "파리바게뜨 공식",
-    "lastAttemptAt": "2026-12-29",
-    "lastSuccessAt": "2026-12-29",
+    "lastAttemptAt": "2026-12-30",
+    "lastSuccessAt": "2026-12-30",
     "failStreak": 0,
     "lastError": null,
     "lastCount": 18
   },
   "TL-": {
     "name": "뚜레쥬르 공식",
-    "lastAttemptAt": "2026-12-29",
+    "lastAttemptAt": "2026-12-30",
     "lastSuccessAt": "2026-12-04",
-    "failStreak": 25,
+    "failStreak": 26,
     "lastError": "fetch failed",
     "lastCount": 3
   },
   "DK-": {
     "name": "던킨 공식",
-    "lastAttemptAt": "2026-12-29",
-    "lastSuccessAt": "2026-12-28",
-    "failStreak": 1,
-    "lastError": "던킨 https://www.dunkindonuts.co.kr/event?flag=A 응답은 정상인데 0건",
-    "lastCount": 13
+    "lastAttemptAt": "2026-12-30",
+    "lastSuccessAt": "2026-12-30",
+    "failStreak": 0,
+    "lastError": null,
+    "lastCount": 14
   },
   "BN-": {
     "name": "브레댄코 공식",
-    "lastAttemptAt": "2026-12-29",
+    "lastAttemptAt": "2026-12-30",
     "lastSuccessAt": "2026-11-21",
-    "failStreak": 39,
+    "failStreak": 40,
     "lastError": "Unexpected token '<', \"<html><bod\"... is not valid JSON",
     "lastCount": 0
   },
   "PC-": {
     "name": "파리크라상 공식",
-    "lastAttemptAt": "2026-12-29",
+    "lastAttemptAt": "2026-12-30",
     "lastSuccessAt": "2026-11-21",
-    "failStreak": 39,
+    "failStreak": 40,
     "lastError": "오류 없이 0건",
     "lastCount": 1
   },
   "DC-": {
     "name": "떡보의하루 공식",
-    "lastAttemptAt": "2026-12-29",
-    "lastSuccessAt": "2026-12-29",
+    "lastAttemptAt": "2026-12-30",
+    "lastSuccessAt": "2026-12-30",
     "failStreak": 0,
     "lastError": null,
     "lastCount": 1
